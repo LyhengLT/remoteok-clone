@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remote Jobs in Programming, Design, Sales and more #OpenSalaries</title>
+    <link rel="icon" type="image/x-icon" href="../images/remoteok.gif">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/index/main.js" type="module"></script>
+</head>
+<body>
+<!-- Header -->
+<div class="header">
+    <div class="top-right-wrapper">
+        <nav class="btn-top" id="header-btns"></nav>
+    </div>
+</div>
+
+<!-- Announcement -->
+<div id="announcement"></div>
+
+<!-- Filter-wrapper -->
+<div class="filter-sticky-wrapper">
+    <div class="filter">
+
+        <!-- Logo + dropdown menu -->
+        <div class="logo-section">
+            <img src="images/remoteok.gif" alt="logo" class="logo" id="login-logo-btn">
+            <img src="images/arrow.svg" alt="arrow" class="logo-arrow">
+            <div class="logo-dropdown" id="logo-dropdown"></div> 
+        </div>
+        <!-- Filter inputs: search, location, salary, benefits, sort -->
+        <div class="filter-1">
+
+            <!-- Search -->
+            <div class="lh-filter-wrapper">
+                    <input type="text" id="search-input" class="lh-filter-input lh-search-input" placeholder="🔍Search">
+                    <img src="images/arrow.svg" alt="arrow" class="lh-filter-arrow">
+                    <div class="lh-filter-dropdown" id="search-dropdown"></div>
+                </div>
+
+            <!-- Location -->
+            <div class="lh-filter-wrapper">
+                <input type="text" id="location-input" class="lh-filter-input lh-location-input" placeholder="🌍 Location">
+                <img src="images/arrow.svg" alt="arrow" class="lh-filter-arrow">
+                <div class="lh-filter-dropdown" id="location-dropdown"></div>
+            </div>
+
+            <!-- Salary -->
+                <div class="lh-filter-wrapper">
+                    <input type="text" id="salary-input" class="lh-filter-input lh-salary-input" placeholder="💵 Salary" readonly>
+                    <img src="images/arrow.svg" alt="arrow" class="lh-filter-arrow">
+                    <div id="salary-dropdown"></div>
+                </div>
+
+            <!-- Benefits -->
+            <div class="lh-filter-wrapper">
+                <input type="text" id="benefits-input" class="lh-filter-input lh-benefits-input" placeholder="🎁 Benefits" readonly>
+                <img src="images/arrow.svg" alt="arrow" class="lh-filter-arrow">
+                <div class="lh-filter-dropdown" id="benefits-dropdown"></div>
+            </div>
+
+            <!-- Sort by -->
+            <div class="lh-sort-by-right" id="sort-by">
+            </div>
+        </div>
+    </div>
+    <!-- Filter 2 -->
+    <div class="filter-2" id="filter-tags"></div>
+</div>
+
+<!-- Jobs Section -->
+<div id="lh-jobsboard">
+    <div id="jobs-board1"></div>
+</div>
+
+<!-- Ads under job boards -->
+<div id="premium-banner"></div>
+
+<!-- Jobsboard-1 show after the premium banner -->
+<div id="lh-jobsboard-1">
+    <div id="jobs-board2"></div>
+</div>
+
+<!-- Subscribe -->
+<div id="subscribe"></div>
+
+</body>
+</html>

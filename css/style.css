@@ -1,0 +1,1200 @@
+* {
+  margin: 0;
+}
+body {
+  background: #faf9f6;
+  font-family: system-ui,sans-serif,"Nunito","Helvetica","Arial",sans-serif;
+  padding-bottom: 80px;
+}
+
+.header {
+  display: flex;
+  padding: 10px 20px;
+  justify-content: flex-end;
+}
+.top-right-wrapper {
+  margin-left: auto;
+}
+
+/* Base button krop button jab yok style pi nis */
+.lh-btn {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 7px 8px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+}
+.btn-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Button health insurance */
+.lh-btn-health {
+  background-color: #5656c2;
+  border-color: #5656c2;
+  color: white;
+  margin-right: 7px;
+}
+.lh-btn-health:hover {
+  background-color: white;
+  color: #5bc6c6;
+  border-color:#5bc6c6;
+}
+
+/* Blue button post job app subscribe */
+.lh-btn-blue {
+  background-color: #0072b1;
+  border-color: #0072b1;
+  color: white;
+  margin-right: 7px;
+}
+.lh-btn-blue1 {
+  background-color: #0072b1;
+  border-color: #0072b1;
+  color: white;
+  margin-right: 7px;
+}
+.lh-btn-blue:hover {
+  background-color: white;
+  color: #0072b1;
+  border-color: #0072b1;
+}
+.lh-btn-outline {
+  background-color: white;
+  color: #0072b1;
+  border-color: #0072b1;
+}
+.lh-btn-outline:hover {
+  background-color: #0072b1;
+  color: white;
+}
+.lh-btn-black {
+  background-color: white;
+  color: black;
+  border-color: black;
+}
+.lh-btn-black:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Announcement under header */
+.announcement {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 10px auto;
+    padding: 20px 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
+    white-space: nowrap;
+    width: calc(100% - 40px);
+}
+.announcement:hover {
+    background-color: #f4f2ef;
+    cursor: pointer;
+}
+
+/* Buttons នៅ right side of announcement */
+.announcement-btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.announcement span {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Logosection */
+.logo-section {
+    position: relative;
+}
+.logo-dropdown {
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 500px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background-color: whitesmoke;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    z-index: 999;
+    padding: 8px 0;
+    cursor: zoom-in;
+}
+.logo-dropdown.open {
+    display: block;
+}
+.logo-dd-top {
+    padding: 6px 15px;
+    margin-bottom: 0;
+    display: flex;
+    gap: 60px;
+    padding: 5px 15px;
+    margin-bottom: 5px; 
+}
+.logo-dd-top a {
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #0f1115;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+.logo-dd-top a:hover {
+  background-color: #f5f5f5;
+}
+.logo-dd-section {
+    font-size: 10px;
+    font-weight: 800;
+    color: black;
+    letter-spacing: 0.5px;
+    padding: 10px 15px 4px;
+    display: flex;
+    align-items: center;
+}
+.logo-dd-section::after {
+  content: '';
+  flex: 1;
+  height: 1.5px;
+  background-color: #e8e8e8;
+}
+.logo-dd-section:first-of-type {
+  border-top: none;
+  margin-top: 0;
+}
+.logo-dd-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 5px;
+}
+.logo-dd-grid a {
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #0f1115;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+.logo-dd-grid a:hover {
+  background-color: #0072b1;
+  color: white;
+}
+
+/* Filter-section */
+.filter-sticky-wrapper {
+    position: sticky;
+    top: 0;
+    background-color: #faf9f6;
+    
+    z-index: 100;
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+.filter {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    margin: 10px auto 10px;
+    align-items: center;
+    gap: 5px;
+    box-sizing: border-box;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+.logo:active {
+  outline: 4px solid salmon;
+}
+.logo:focus {
+  outline: 4px solid salmon;
+}
+.logo:hover {
+  opacity: 0.7;
+}
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+.logo-arrow {
+    width: 15px;
+    height: 15px;
+    cursor: zoom-in;
+    margin-left: 3px;
+}
+.filter-1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+.lh-filter-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    border-radius: 12px;
+}
+
+/* Shared style for all filter inputs */
+.lh-filter-input {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 6px 20px;
+    font-size: 15px;
+    font-weight: 800;
+    color: black;
+    outline: none;
+    cursor: cell;
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 32px;
+}
+.lh-filter-input:hover {
+  background-color: #faf9f6;
+}
+.lh-filter-input::placeholder {
+    color: black;
+    opacity: 1;
+}
+.lh-filter-input:focus-within {
+  outline: 4px solid #f8a09e;
+  border: none;
+}
+
+/* Individual width for each input box */
+.lh-search-input {
+    width: 170px;
+    padding: 8px 2px 8px 13px;
+  }
+.lh-location-input {
+    width: 98px;
+    padding: 8px 32px 8px 14px;
+  }
+.lh-salary-input {
+    width: 80px;
+    padding: 8px 32px 8px 14px;
+  }
+.lh-benefits-input {
+    width: 98px;
+    padding: 8px 32px 8px 14px;
+  }
+.lh-filter-arrow {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+/* Dropdowns list choh under search, location, benefits */
+.lh-filter-dropdown {
+  background-color: #faf9f6;
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 400px;
+  max-height: 450px;
+  overflow-y: scroll;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  z-index: 999;
+  border: 1px solid rgb(214, 213, 213);
+  padding-top: 7px;
+}
+
+/* Each option item inside dropdown */
+.lh-filter-option {
+  font-size: 15px;
+  font-weight: bold;
+  padding: 6px 20px;
+  cursor: cell;
+  position: relative;
+  margin: 4px;
+  border-radius: 12px;
+}
+.lh-filter-option:hover{
+  background-color: #f6f4f4;
+}
+.lh-filter-option:hover .lh-tooltip-text{
+  opacity: 1;
+  visibility: visible;
+}
+.lh-option-header {
+  padding: 8px 18px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #333;
+  background-color: #faf9f6;
+  text-transform: uppercase;
+}
+
+/* Salary dropdown */
+.lh-salary-dropdown {
+  background-color: white;
+  display: none;
+  position: absolute;
+  top: 37px;
+  left: 0;
+  width: 280px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  z-index: 999;
+}
+.lh-salary-range-header {
+  display: flex;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  justify-content: space-between;
+}
+#salary-slider {
+  width: 100%;
+  cursor: cell;
+  accent-color: #0072b1;
+}
+
+/* Sort-by section */
+.lh-sort-by-right {
+  margin-left: auto;
+}
+.lh-sort-by {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 800;
+  color: black;
+  outline: none;
+  cursor: cell;
+  width: 150px;
+  appearance: none;
+}
+
+/* Filter 2 */
+.filter-2 {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto 8px;
+  flex-direction: row;
+  gap: 4px;
+  box-sizing: border-box;
+}
+.lh-flex-break {
+  flex-basis: 100%;
+  height: 0;
+}
+.lh-filter-tag {
+  background-color: white;
+  display: inline-flex;
+  align-items: center;
+  border: 2px dashed #dddddd;
+  border-radius: 13px;
+  padding: 6px 8px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #999;
+  cursor: cell;
+  position: relative;
+  filter: saturate(0);
+  gap: 7px;
+  white-space: nowrap;
+}
+#lh-tooltip {
+  position: fixed;
+  background: #ffffff;
+  color: #0f1115;
+  font-size: 13px;
+  font-weight: 400;
+  white-space: nowrap;
+  padding: 7px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.13);
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  overflow: visible;
+  border-color: 1px solid #ddd;
+}
+#lh-tooltip::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 12px solid transparent;
+  border-bottom-color: rgba(0, 0, 0, 0.15);
+  margin-top: 1px;
+  border: 1px solid #ddd;
+}
+#lh-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 11px solid transparent;
+  border-bottom-color: #ffffff;
+}
+#lh-tooltip.no-arrow::before,
+#lh-tooltip.no-arrow::after {
+  display: none !important;
+}
+.lh-tooltip-text {
+  position: absolute;
+  top: 44px;
+  left: 50px;
+  transform: translateX(-50%);
+  background-color: white;
+  color: #333;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba (0,0,0,0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.2s ease;
+}
+.lh-tooltip-text::before {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 0 10px 14px 10px;
+  border-style: solid;
+  border-color: transparent transparent white transparent;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 9999;
+  filter: drop-shadow(0 -2px 2px rgba(0,0,0,0.08));
+}
+.lh-filter-tag.active {
+    border: none;
+    box-shadow: 0 0 0 1px #dddddd;
+    padding: 9px 32px 11px 10px;
+    opacity: 1;
+    filter: saturate(1);
+    color: #0f1115;
+    cursor: zoom-out;
+}
+.lh-tag-remover {
+    width: 13px;
+    height: 13px;
+    display: none;
+    position: absolute;
+    right: 11px;
+    opacity: 0.5;
+}
+.lh-tag-remover:hover {
+    opacity: 1;
+}
+.lh-filter-tag.active .lh-tag-remover {
+    display: inline;
+}
+
+/* Jobsboard main container */
+#lh-jobsboard {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Job detail panel that banhhanh chor when job card joch */
+.lh-job-detail {
+  display: none;
+  border: 1px solid #e0e0e0;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  margin-top: -10px;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(#1565c0 -5%, #ffffff 100px);
+}
+.lh-job-detail.open {
+  display: flex;
+}
+
+/* Remove bottom corners of card when detail open */
+.lh-job.expanded {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-color: transparent;
+}
+.lh-detail-body {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 30px;
+}
+.lh-detail-left {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+}
+.lh-detail-left h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0;
+}
+.lh-detail-left h3 {
+  font-size: 18px;
+  font-weight: 650;
+  margin: 0;
+}
+.lh-detail-left p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+.lh-detail-left ul {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.lh-detail-left ul li {
+  font-size: 15px;
+  color: #333;
+}
+
+/* Detail right ar blue sidebar with logo, apply, share */
+.lh-detail-right {
+  width: 220px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background-color: #1565c0;
+  border: 6px solid white;
+  border-radius: 20px;
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+  height: fit-content;
+}
+.lh-detail-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1a2a4a;
+  border: 12px solid white;
+  box-shadow: 0 0 0 6px #1a5faa;
+  padding: 5px;
+}
+.lh-detail-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  margin: 0;
+}
+.lh-detail-company {
+  font-size: 17px;
+  color: rgba(255,255,255,0.7);
+  margin: 0;
+}
+.lh-detail-website {
+  font-size: 12px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 2px solid rgba(255,255,255,0.6);
+}
+.lh-detail-apply {
+  background-color: white;
+  color: #1565c0;
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 800;
+  text-decoration: none;
+  display: block;
+  box-sizing: border-box;
+}
+.lh-detail-share {
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0;
+}
+.lh-detail-share-input {
+  width: 100%;
+  background: white; 
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 11px;
+  color: #0072b1;
+  box-sizing: border-box;
+  cursor: text;
+  outline: none;
+}
+.lh-expand-detail {
+  background: white;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.lh-expand-apply {
+  background: white;
+  border: 1px solid rgb(198, 195, 195);
+  border-radius: 20px;
+  padding: 25px 30px;
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 15px;;
+}
+.lh-expand-apply p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 12px 0;
+}
+.lh-expand-apply h1 {
+  padding-top: 1px;
+  margin: 0 0 6px 0;
+  gap: 10px;
+}
+.lh-detail-apply-btn {
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: block;
+  box-sizing: border-box;
+  margin-top: 15px;
+}
+.lh-job-ad {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3ecfb2, #2ab5d1);
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+.lh-ad-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.lh-ad-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: white;
+}
+.lh-ad-description {
+  font-size: 14px;
+  color: white;
+  opacity: 0.9;
+}
+.lh-ad-label {
+  color: #fff;
+  opacity: 0.5;
+  font-size: 10px;
+  font-weight: normal;
+}
+.lh-signup-btn {
+  background-color: white;
+  color: #273C49;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 15px;
+  opacity: 1;
+}
+.lh-signup-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Job card ler each row in the job list */
+.lh-job {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 30px;
+  border-radius: 12px;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  position: relative;
+  margin-bottom: 8px;
+}
+.lh-job:hover {
+  opacity: 0.75;
+  background-color: #f4f2ef;
+}
+
+/* Featured blue card for the top job */
+.lh-job-featured {
+  background-color: #1565c0;
+  border: none;
+}
+.lh-job-featured:hover {
+  background-color: #1255a8;
+}
+
+/* Round company logo on left of card */
+.lh-job-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 3px solid whitesmoke;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.lh-job-logo1 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: black;
+}
+.lh-job-logo2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.jobtitle{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.new{
+  width: 30px;
+  height: 14px;
+  display:inline-block;
+  top: 2px;
+}
+.lh-job-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 4px;
+}
+.lh-job-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lh-job-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0;
+  color: #0f1115;
+}
+.lh-job-featured .lh-job-title {
+  color: white;
+}
+.lh-job-verified {
+  background-color: #62e566;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 7px;
+  border-radius: 5px;
+}
+.jobtitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.lh-job-company {
+  font-size: 14px;
+  color: #888;
+  font-weight: 600;
+}
+.lh-job-featured .lh-job-company {
+  color: rgba(255,255,255,0.8);
+}
+.lh-job-tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.lh-job-tag {
+  font-size: 10px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 4px 10px;
+  border: 1px solid #ddd;
+  color: #555;
+  white-space: nowrap;
+}
+.lh-job-featured .lh-job-tag {
+  background-color: white;
+  color: black;
+}
+.lh-job-categories {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.lh-job-cat {
+  font-size: 13px;
+  font-weight: 700;
+  border: 2px solid #333;
+  border-radius: 20px;
+  padding: 5px 12px;
+  color: #333;
+  background-color: white;
+  cursor: cell;
+}
+.lh-job-cat1 {
+  font-size: 13px;
+  font-weight: 700;
+  border: 2px solid;
+  border-radius: 20px;
+  padding: 5px 12px;
+  color: #0072b1;
+  background-color: white;
+  cursor: cell;
+}
+.lh-job-featured .lh-job-cat {
+  border-color: rgba(255,255,255,0.5);
+  color: #0072b1;
+}
+.lh-job-time {
+  font-size: 13px;
+  color: #888;
+  flex-shrink: 0;
+  align-self: center;
+  padding-left: 30px;
+}
+.lh-job-time img {
+  width: 12px;
+  margin: -2px 4px;
+}
+#paper-clip {
+  filter: invert()
+}
+.lh-job-featured .lh-job-time {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Apply button min see leak until hover on card */
+.lh-job-apply {
+  text-align: center;
+  width: 100px;
+  visibility: hidden;
+  background-color: #0072b1;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 15px;
+  opacity: 1;
+}
+.lh-nomad:hover {
+  opacity: 0.75;
+  background-color: #f4f2ef;
+}
+
+.lh-job:hover .lh-job-apply {
+  visibility: visible;
+}
+.lh-job-apply1 {
+  text-align: center;
+  width: 100px;
+  visibility: hidden;
+  background-color: white;
+  color: #0072b1;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 15px;
+  opacity: 1;
+}
+.lh-job:hover .lh-job-apply1 {
+  visibility: visible;
+}
+.lh-subscribe {
+  width: 100%;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background-color: white;
+  border-top: 1px solid #e0e0e0;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+}
+.lh-subscribe span {
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.lh-subscribe-input {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 10px 10px;
+  font-weight: bold;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  font-size: 15px;
+  outline: none;
+  width: 165px;
+  text-align: left;
+  background-color: whitesmoke;
+}
+.lh-subscribe-input::placeholder {
+  color: black;
+}
+.lh-subscribe-input:focus-within {
+  outline: 4px solid #f8a09e;
+}
+
+/* Big ads */
+.ads-premium {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.ads-premium:hover {
+  opacity: 0.7;
+  cursor: pointer;
+}
+.lh-premium-banner {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 0 1px;
+}
+.lh-premium-img {
+  background-color: black;
+  width: 50%;
+  border-radius: 20px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Text block on the right */
+.lh-premium-info {
+  padding: 50px 20px;
+  transform: translateX(30px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+.lh-premium-title {
+  font-size: 30px;
+  color: #0f1115;
+  margin: 0;
+}
+.lh-premium-desc {
+  font-size: 15px;
+  color: #555;
+  margin: 0;
+  line-height: 1.6;
+}
+.lh-premium-stars {
+  font-size: 15px;
+  color: #f4b400;
+  font-weight: 600;
+}
+.lh-premium-stars span {
+  color: #555;
+}
+.lh-premium-btn {
+  width: 100%;
+  text-align: center;
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: block;
+  box-sizing: border-box;
+}
+#lh-jobsboard-1 {
+  max-width: 1000px;
+  margin: 14px auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Phone */
+@media (max-width: 768px) {
+
+/* Announcement */
+.announcement {
+  flex-direction: column;
+  padding: 14px 16px;
+  gap: 10px;
+}
+.announcement-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Filter */
+.filter {
+  padding: 0 12px;
+  gap: 8px;
+}
+.filter-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+.lh-filter-wrapper {
+  width: 100%;
+}
+.lh-filter-wrapper:first-child {
+  grid-column: 1 / -1;
+}
+.lh-search-input,
+.lh-location-input,
+.lh-salary-input,
+.lh-benefits-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 32px 10px 12px;
+  font-size: 13px;
+}
+.lh-sort-by-right {
+  width: 100%;
+  margin-left: 0;
+}
+.lh-sort-by {
+  width: 100%;
+  box-sizing: border-box;
+}
+.filter-2 {
+  padding: 0 12px;
+}
+
+/* Job cards */
+.lh-job {
+  padding: 14px 16px;
+  gap: 12px;
+  border-radius: 8px;
+}
+.lh-job-logo {
+  width: 38px;
+  height: 38px;
+}
+.lh-job-title {
+  font-size: 14px;
+}
+.lh-job-categories,
+.lh-job-time,
+.lh-job-apply {
+  display: none;
+}
+
+/* Job detail panel */
+.lh-detail-body {
+  flex-direction: column;
+  padding: 16px;
+}
+.lh-detail-right {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px 16px;
+}
+
+/* Premium banner */
+.lh-premium-banner {
+  flex-direction: column;
+}
+.lh-premium-img {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+}
+.lh-premium-info {
+  padding: 20px 16px;
+}
+
+/* Ad card */
+.lh-job-ad {
+  flex-wrap: wrap;
+  padding: 14px 16px;
+  gap: 10px;
+  border-radius: 8px;
+}
+.lh-signup-btn {
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* Subscribe bar */
+.lh-subscribe {
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  gap: 8px;
+}
+.lh-subscribe-input {
+  width: 100%;
+  }
+}

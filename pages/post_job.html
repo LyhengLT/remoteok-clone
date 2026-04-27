@@ -1,0 +1,891 @@
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Hire Remotely</title>
+            <link rel="icon" type="image/x-icon" href="../images/remoteok.gif">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="../css/post_job.css">
+        </head>
+        <body>
+
+            <!-- Header -->
+            <div class="head-wrapper">
+                <a href="../index.html" class="remote-ok-logo">
+                    <span class="logo-remote">remote</span>
+                    <span class="logo-line"> | </span>
+                    <div class="logo-ok-wrap">
+                        <span class="logo-ok">OK<span class="logo-trademark">®</span></span>
+                    </div>
+                </a>
+                <a href="/" class="hire-title">Hire remotely</a>
+                <a href="#" class="btn btn-blue">Buy a bundle →</a>
+            </div>
+
+            <!-- Discount block -->
+            <div class="disc-block">
+                <div class="code block">
+                    <span>🏷 A discount of 10% with code 69A5E9A41C9EE76E2C446FAA05E9E6F4 is applied on checkout</span>
+                </div>
+                <div class="save block">
+                    <span>⛳️ Save up to 50% when buying multiple job posts — <u>Buy a bundle →</u></span>
+                </div>
+            </div>
+
+            <!-- Main layout -->
+            <div class="flexbox">
+                <div class="left">
+
+                    <!-- Let's start -->
+                    <div class="group">
+                        <div class="group-heading">LET'S START</div>
+
+                        <!-- Position -->
+                        <div>
+                            <span class="head">Position*</span>
+                            <input type="text" name="position" class="posi" autocomplete="off" maxlength="60" data-required="required" data-name="a job position" placeholder="Position">
+                            <span class="info">
+                                Please specify as single job position like "Marketing Manager" or "Node JS Developer",
+                                not a sentence like "Looking for PM / Biz Dev / Manager". We know your job is important
+                                but please DO NOT WRITE IN FULL CAPS. If posting multiple roles, please create multiple job posts.
+                                A job post is limited to a single job. We only allow real jobs, absolutely no MLM-type courses
+                                "learn how to work online" please.
+                            </span>
+                        </div>
+
+                        <!-- Company -->
+                        <div>
+                            <span class="head">Company*</span>
+                            <input type="text" name="position" autocomplete="off" maxlength="60" data-required="required" data-name="a job position" placeholder="Company name">
+                            <span class="info">Your company's brand/trade name: without Inc., Ltd., B.V., Pte., etc.</span>
+                        </div>
+
+                        <!-- Job description -->
+                        <div class="description_editor" id="description_editor">
+                            <span class="head">
+                                <span>Job description*</span>
+                                <button type="button" class="btn btn-blue btn-ai" title="AI Generate Description">
+                                    &#10024;Write with AI
+                                </button>
+                            </span>
+                        </div>
+
+                        <!-- Editor -->
+                        <div class="editor-container">
+                            <div class="toolbar">
+                                <div class="toolbar-group">
+                                    <button class="tb-btn btn-undo" title="Undo">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+                                    </button>
+                                    <button class="tb-btn btn-redo" title="Redo">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg>
+                                    </button>
+                                </div>
+                                <div class="toolbar-group">
+                                    <button class="tb-btn btn-strong"><strong>B</strong></button>
+                                    <button class="tb-btn btn-italic"><em style="font-family:Georgia,serif;">I</em></button>
+                                </div>
+                                <div class="toolbar-group">
+                                    <button class="tb-btn tb-btn--text">H1</button>
+                                    <button class="tb-btn tb-btn--text">H2</button>
+                                </div>
+                                <div class="toolbar-group">
+                                    <button class="tb-btn">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="#555"><circle cx="4" cy="6" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="4" cy="18" r="1.5"/><rect x="8" y="5" width="13" height="2" rx="1"/><rect x="8" y="11" width="13" height="2" rx="1"/><rect x="8" y="17" width="13" height="2" rx="1"/></svg>
+                                    </button>
+                                    <button class="tb-btn">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><line x1="10" y1="6" x2="21" y2="6"/><line x1="10" y1="12" x2="21" y2="12"/><line x1="10" y1="18" x2="21" y2="18"/><text x="3" y="7" font-size="5" fill="#555" stroke="none">1</text><text x="3" y="13" font-size="5" fill="#555" stroke="none">2</text><text x="3" y="19" font-size="5" fill="#555" stroke="none">3</text></svg>
+                                    </button>
+                                </div>
+                                <div class="toolbar-group">
+                                    <button class="tb-btn btn-align-left">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="9" y1="12" x2="21" y2="12"/><line x1="9" y1="18" x2="21" y2="18"/><polyline points="7,9 3,12 7,15"/></svg>
+                                    </button>
+                                    <button class="tb-btn">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="9" y1="12" x2="21" y2="12"/><line x1="9" y1="18" x2="21" y2="18"/><polyline points="3,9 7,12 3,15"/></svg>
+                                    </button>
+                                </div>
+                                <div class="toolbar-group">
+                                    <button class="tb-btn">
+                                        <svg width="20" height="18" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="editor-body" contenteditable="true"></div>
+                        </div>
+
+                        <!-- Employment type -->
+                        <div>
+                            <span class="head">Employment Type*</span>
+                            <select class="employment-type" id="employment-type">
+                                <option selected value="time">Full-Time</option>
+                                <option value="time">Part-Time</option>
+                                <option value="time">Contractor</option>
+                                <option value="time">Temporary</option>
+                                <option value="time">Intership</option>
+                                <option value="time">Per diem</option>
+                                <option value="time">Volunteer</option>
+                                <option value="time">Onsite</option>
+                            </select>
+                        </div>
+
+                        <!-- Primary tag -->
+                        <div>
+                            <span class="head">Primary Tag*</span>
+                            <select name="primary-tag">
+                                <option selected value="tags">Select a primary tag</option>
+                                <option value="tags">Software Development</option>
+                                <option value="tags">Customer Support</option>
+                                <option value="tags">Sales</option>
+                                <option value="tags">Marketing</option>
+                                <option value="tags">Design</option>
+                                <option value="tags">Front End</option>
+                                <option value="tags">Back End</option>
+                                <option value="tags">Legal</option>
+                                <option value="tags">Testing</option>
+                                <option value="tags">Quality Assurance</option>
+                                <option value="tags">Non-Tech</option>
+                                <option value="tags">Other</option>
+                            </select>
+                            <span class="info">This primary tag shows first and increases visibility in the main sections.
+                                Your job is shown on every page that is tagged with though. E.g.
+                                if you tag it as PHP, it shows for Remote PHP Jobs etc..</span>
+                        </div>
+
+                        <!-- Tags keywords or stacks -->
+                        <div class="tag-keyword">
+                            <span class="head">Tags, Keywords or Stacks*</span>
+                            <input type="text" id="tag-input" class="lh-filter-input " placeholder="Type a tag or keyword to search and add it">
+                            <div class="lh-filter-dropdown" id="tag-dropdown">
+                                <div class="lh-filter-option">🎧 Support</div>
+                                <div class="lh-filter-option">🤓 Engineer</div>
+                                <div class="lh-filter-option">🤓 Software</div>
+                                <div class="lh-filter-option">👵 Senior</div>
+                                <div class="lh-filter-option">🛠 Technical</div>
+                                <div class="lh-filter-option">💼 Management</div>
+                                <div class="lh-filter-option">🚀 Growth</div>
+                                <div class="lh-filter-option">🤓 Engineering</div>
+                                <div class="lh-filter-option">👩‍✈️ Lead</div>
+                                <div class="lh-filter-option">🎨 Design</div>
+                                <div class="lh-filter-option">💼 Manager</div>
+                                <div class="lh-filter-option">💼 Sales</div>
+                                <div class="lh-filter-option">💰 Finance</div>
+                                <div class="lh-filter-option">🔑 Security</div>
+                                <div class="lh-filter-option">🚥 Marketing</div>
+                                <div class="lh-filter-option">♾️ Operations</div>
+                                <div class="lh-filter-option">☁️ Cloud</div>
+                                <div class="lh-filter-option">♾️ System</div>
+                                <div class="lh-filter-option">♾️ Operational</div>
+                                <div class="lh-filter-option">💼 Strategy</div>
+                                <div class="lh-filter-option">🤓 Code</div>
+                                <div class="lh-filter-option">💼 Leader</div>
+                                <div class="lh-filter-option">🔌 Non Tech</div>
+                                <div class="lh-filter-option">🧑‍🏫 Training</div>
+                                <div class="lh-filter-option">✍️ Content</div>
+                                <div class="lh-filter-option">💼 Executive</div>
+                                <div class="lh-filter-option">👩‍⚕️ Analytics</div>
+                                <div class="lh-filter-option">📦 Saas</div>
+                                <div class="lh-filter-option">🤓 Web</div>
+                                <div class="lh-filter-option">💉 Healthcare</div>
+                                <div class="lh-filter-option">🍑 Backend</div>
+                                <div class="lh-filter-option">🤓 Developer</div>
+                                <div class="lh-filter-option">💰 Finance</div>
+                                <div class="lh-filter-option">🧪 Test</div>
+                                <div class="lh-filter-option">🧑‍🏫 Education</div>
+                                <div class="lh-filter-option">🏅 Crypto</div>
+                                <div class="lh-filter-option">♾️ Director</div>
+                                <div class="lh-filter-option">🎒 Travel</div>
+                                <div class="lh-filter-option">🤖 API</div>
+                                <div class="lh-filter-option">🧪 Test</div>
+                                <div class="lh-filter-option">⏰ Full Time</div>
+                                <div class="lh-filter-option">♾️ Reliability</div>
+                                <div class="lh-filter-option">🐁 Go</div>
+                                <div class="lh-filter-option">📦 Arhitect</div>
+                                <div class="lh-filter-option">📱 Mobile</div>
+                                <div class="lh-filter-option">🎯 Recruitment</div>
+                                <div class="lh-filter-option">📼 Video</div>
+                                <div class="lh-filter-option">🤔 Analyst</div>
+                            </div>
+                            <span class="info">Short tags are preferred. Use tags like industry and tech stack. The first 3 or 4 tags are shown on the site, the other tags aren't but the job will be shown on each tag specific page (like /remote-react-jobs).
+                                We also sometimes generate tags automatically after you post/edit to supplement.</span>
+                        </div>
+
+                        <!-- Job restricted to locations -->
+                        <div>
+                            <span class="head">Job is restricted to locations? <span class="badge">New</span></span>
+                            <div class="loc-wrap" id="locContainer">
+                                <div class="loc-tag">
+                                    <span>🌏 Worldwide</span>
+                                    <button class="loc-remove" onclick="removeTag(this)">✕</button>
+                                </div>
+                                <input type="text" class="loc-input" id="locInput"
+                                    placeholder="Type a location this job is restricted to like Worldwide, Europe, or Netherlands"
+                                    oninput="filterDropdown(this.value)" onfocus="showDropdown()">
+                                <div class="loc-dropdown" id="locDropdown">
+                                    <div class="loc-group">
+                                        <div class="loc-group-title">Regions</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🦁 Africa</div>
+                                        <div class="loc-item" onclick="selectItem(this)">⛩ Asia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇪🇺 Europe</div>
+                                        <div class="loc-item" onclick="selectItem(this)">💃 Latin America</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🕌 Middle East</div>
+                                        <div class="loc-item" onclick="selectItem(this)">⛰️ North America</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🌊 Oceania</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🌏 Worldwide</div>
+                                    </div>
+                                    <div class="loc-group">
+                                        <div class="loc-group-title">Countries</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇦🇫 Afghanistan</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇦🇱 Albania</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇩🇿 Algeria</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇦🇺 Australia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇦🇹 Austria</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇧🇪 Belgium</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇧🇷 Brazil</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇰🇭 Cambodia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇨🇦 Canada</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇨🇳 China</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇫🇷 France</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇩🇪 Germany</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇮🇳 India</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇮🇩 Indonesia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇮🇪 Ireland</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇮🇱 Israel</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇮🇹 Italy</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇯🇵 Japan</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇲🇽 Mexico</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇳🇱 Netherlands</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇳🇿 New Zealand</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇳🇬 Nigeria</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇳🇴 Norway</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇵🇰 Pakistan</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇵🇭 Philippines</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇵🇱 Poland</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇵🇹 Portugal</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇷🇴 Romania</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇷🇺 Russia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇸🇦 Saudi Arabia</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇸🇬 Singapore</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇿🇦 South Africa</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇰🇷 South Korea</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇪🇸 Spain</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇸🇪 Sweden</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇨🇭 Switzerland</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇹🇼 Taiwan</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇹🇷 Turkey</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇺🇦 Ukraine</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇦🇪 United Arab Emirates</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇬🇧 United Kingdom</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇺🇸 United States</div>
+                                        <div class="loc-item" onclick="selectItem(this)">🇻🇳 Vietnam</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="info">
+                                If you'd only like to hire people from a specific location or timezone this remote job is restricted to
+                                (e.g. Europe, United States or Japan). If not restricted, please leave it as "Worldwide".
+                                The less restricted this is, the more applicants you will get. Keeping it "Worldwide" is highly
+                                recommended as you'll have access to a worldwide pool of talent.
+                                <strong>To promote fairness in remote work positions, <a href="#">worldwide jobs are ranked higher</a>.</strong>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Design your job post -->
+                    <div class="group">
+                        <div class="group-heading">Design your job post</div>
+
+                        <p class="design-option">
+                            <input type="checkbox" checked name="show_logo" class="design-check">
+                            <span class="design-text">Show my ⭐️ company logo besides my post (+$44)
+                                <span class="design-badge">2x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" checked name="email_blast" class="design-check">
+                            <span class="design-text">Email blast my job post to <span class="design-big">📮 2,318,745</span> remote candidates (+$89)
+                                <span class="design-badge">3x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" checked name="auto_match" class="design-check">
+                            <span class="design-text">Get auto matched with suitable applicants from our <a href="#" class="design-link">directory of remote workers</a></span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" checked name="short_link" class="design-check">
+                            <span class="design-text">Create a <img src="https://remoteok.com/assets/qr_icon.png?1755892214" alt="qr-code" class="qr-code"> QR-code short link for your post like <a href="#" class="design-link">rok.co/co</a> to share easily (+$44)</span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" checked name="highlight" class="design-check">
+                            <span class="design-text">Highlight your post in ⚠️ yellow (+$49)
+                                <span class="design-badge">2x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" name="sticky_day" class="design-check">
+                            <span class="design-text">Sticky your post so it stays on 📌 top of the frontpage for ⏰ 24 hours (+$89)
+                                <span class="design-badge">2x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" name="sticky_week" class="design-check">
+                            <span class="design-text">Sticky your post so it stays on 📌 top of the frontpage for 🗓 1 entire week (+$179)
+                                <span class="design-badge">6x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" name="sticky_month" class="design-check">
+                            <span class="design-text">Sticky your post so it stays on 📌 top of the frontpage for 🗓 1 entire month (+$537)
+                                <span class="design-badge">9x more views</span>
+                            </span>
+                        </p>
+
+                        <p class="design-option">
+                            <input type="checkbox" name="geolock" class="design-check">
+                            <span class="design-text">Geolock your post for people only in the location it's restricted to above and block applicants from elsewhere (+$89)</span>
+                        </p>
+
+                        <p class="design-option design-option--stats">
+                            Expected views <input type="text" readonly class="design-stat-input" value="2,272" id="design-stat-input">
+                            Expected clicks <input type="text" readonly class="design-stat-input" value="256" id="design-stat-input1">
+                        </p>
+
+                        <div class="info" style="margin-bottom:7px; margin-top:7px;">
+                            Pricing of job posts and extra features is dynamic and may change based on how many jobs are posted every week,
+                            for example to avoid too many sticky jobs at one time. Sticky posts are limited to max 2 per company at one time.
+                            Job posts are a) published for 30 days, b) cannot be refunded, and c) renew automatically after 30 days unless you
+                            1) disable auto renew after posting on the edit page, or 2) close your job post on the edit page. We send a reminder
+                            7 days by email before renewing. Renewing is the same price as the original job post for 30 days. If you buy a bundle,
+                            the discounted single job post price is used to renew. Automatic renewals can be self-refunded within 7 days after
+                            renewing with the link in the email.
+                        </div>
+                    </div>
+
+                    <!-- Job details -->
+                    <div class="group">
+                        <div class="group-heading">Job Details</div>
+
+                        <!-- Company logo -->
+                        <div>
+                            <span class="head">Company logo (.JPG or .PNG, square or round)</span>
+                            <div class="logo-box">
+                                <p>💾 Upload</p>
+                                <input type="file" name="company_logo" class="input_company_logo" accept=".jpg,.png">
+                            </div>
+                        </div>
+
+                        <!-- Highlight color -->
+                        <p class="p_highlight_color">
+                            <input type="checkbox" class="design-check" name="highlight_color">
+                            <span class="span_highlight_color">Highlight with your company's 🌈 brand color (+$499) &nbsp;&nbsp;👉</span>
+                            <input type="color" name="highlight_color_value" class="input_color_picker" value="#fff38f">
+                            <span class="design-badge">3x more views</span>
+                        </p>
+
+                        <!-- Salary -->
+                        <div>
+                            <span class="head">Annual Salary or Compensation in USD (Gross, Annualized, Full-Time-Equivalent (FTE) in USD Equivalent)*</span>
+                            <div class="salary-row">
+                                <select class="select_salary_min" id="select_salary_min">
+                                    <option value="">Minimum per year</option>
+                                    <option value="10000">USD 10,000 per year</option>
+                                    <option value="20000">USD 20,000 per year</option>
+                                    <option value="30000">USD 30,000 per year</option>
+                                    <option value="40000">USD 40,000 per year</option>
+                                    <option value="50000">USD 50,000 per year</option>
+                                    <option value="60000">USD 60,000 per year</option>
+                                    <option value="70000">USD 70,000 per year</option>
+                                    <option value="80000">USD 80,000 per year</option>
+                                    <option value="90000">USD 90,000 per year</option>
+                                    <option value="100000">USD 100,000 per year</option>
+                                    <option value="110000">USD 110,000 per year</option>
+                                    <option value="120000">USD 120,000 per year</option>
+                                    <option value="130000">USD 130,000 per year</option>
+                                    <option value="140000">USD 140,000 per year</option>
+                                    <option value="150000">USD 150,000 per year</option>
+                                    <option value="200000">USD 200,000 per year</option>
+                                    <option value="250000">USD 250,000 per year</option>
+                                    <option value="300000">USD 300,000 per year</option>
+                                    <option value="350000">USD 350,000 per year</option>
+                                    <option value="400000">USD 400,000 per year</option>
+                                    <option value="450000">USD 450,000 per year</option>
+                                    <option value="500000">USD 500,000 per year</option>
+                                    <option value="600000">USD 600,000 per year</option>
+                                    <option value="700000">USD 700,000 per year</option>
+                                    <option value="750000">USD 750,000 per year</option>
+                                </select>
+                                <span class="salary-dash">&mdash;</span>
+                                <select class="select_salary_max" id="select_salary_max">
+                                    <option value="">Maximum per year</option>
+                                    <option value="10000">USD 10,000 per year</option>
+                                    <option value="20000">USD 20,000 per year</option>
+                                    <option value="30000">USD 30,000 per year</option>
+                                    <option value="40000">USD 40,000 per year</option>
+                                    <option value="50000">USD 50,000 per year</option>
+                                    <option value="60000">USD 60,000 per year</option>
+                                    <option value="70000">USD 70,000 per year</option>
+                                    <option value="80000">USD 80,000 per year</option>
+                                    <option value="90000">USD 90,000 per year</option>
+                                    <option value="100000">USD 100,000 per year</option>
+                                    <option value="110000">USD 110,000 per year</option>
+                                    <option value="120000">USD 120,000 per year</option>
+                                    <option value="130000">USD 130,000 per year</option>
+                                    <option value="140000">USD 140,000 per year</option>
+                                    <option value="150000">USD 150,000 per year</option>
+                                    <option value="200000">USD 200,000 per year</option>
+                                    <option value="250000">USD 250,000 per year</option>
+                                    <option value="300000">USD 300,000 per year</option>
+                                    <option value="350000">USD 350,000 per year</option>
+                                    <option value="400000">USD 400,000 per year</option>
+                                    <option value="450000">USD 450,000 per year</option>
+                                    <option value="500000">USD 500,000 per year</option>
+                                    <option value="600000">USD 600,000 per year</option>
+                                    <option value="700000">USD 700,000 per year</option>
+                                    <option value="750000">USD 750,000 per year</option>
+                                </select>
+                            </div>
+                            <span class="info salary-info">
+                                <strong class="strong"><u>It's illegal to not share salary range on job posts since 2021.</u></strong>
+                                Posts without salary will automatically show an estimate of salary based on similar jobs.
+                                Remote job postings are <a href="#" class="design-link">legally required to show a salary compensation range</a>
+                                in <strong>many U.S. states and countries</strong>. Google does NOT index jobs without salary data.
+                                If it's a short-term gig, use the annual full-time equivalent. For example, if it's a 2-week project
+                                for $2,000, the annual equivalent would be $2,000 / 2 weeks * 52 weeks = $52,000. Please use USD
+                                equivalent. We don't have currency built-in yet and we'd like to use this salary data to show salary
+                                trends in remote work. <a href="#" class="design-link">Remote OK is a supporter of #OpenSalaries</a>.
+                            </span>
+                        </div>
+
+                        <!-- benefits -->
+                        <div>
+                            <span class="head">Benefits <span class="badge">New</span></span>
+                            <div class="benefits-container">
+                                <div class="benefit-item" data-benefit="401k">💰 401(k)</div>
+                                <div class="benefit-item" data-benefit="distributed_team">🌎 Distributed team</div>
+                                <div class="benefit-item" data-benefit="async">⏰ Async</div>
+                                <div class="benefit-item" data-benefit="vision_insurance">🤓 Vision insurance</div>
+                                <div class="benefit-item" data-benefit="dental_insurance">🦷 Dental insurance</div>
+                                <div class="benefit-item" data-benefit="medical_insurance">🚑 Medical insurance</div>
+                                <div class="benefit-item" data-benefit="unlimited_vacation">🏖 Unlimited vacation</div>
+                                <div class="benefit-item" data-benefit="paid_time_off">🏖 Paid time off</div>
+                                <div class="benefit-item" data-benefit="4_day_workweek">📆 4 day workweek</div>
+                                <div class="benefit-item" data-benefit="pension_matching">💰 401k matching</div>
+                                <div class="benefit-item" data-benefit="company_retreats">🏔 Company retreats</div>
+                                <div class="benefit-item" data-benefit="coworking_budget">🏬 Coworking budget</div>
+                                <div class="benefit-item" data-benefit="learning_budget">📚 Learning budget</div>
+                                <div class="benefit-item" data-benefit="free_gym_membership">💪 Free gym membership</div>
+                                <div class="benefit-item" data-benefit="mental_wellness_budget">🧘 Mental wellness budget</div>
+                                <div class="benefit-item" data-benefit="home_office_budget">🖥 Home office budget</div>
+                                <div class="benefit-item" data-benefit="pay_in_crypto">🥧 Pay in crypto</div>
+                                <div class="benefit-item" data-benefit="pseudonymous">🥸 Pseudonymous</div>
+                                <div class="benefit-item" data-benefit="profit_sharing">💰 Profit sharing</div>
+                                <div class="benefit-item" data-benefit="equity_compensation">💰 Equity compensation</div>
+                                <div class="benefit-item" data-benefit="no_whiteboard">⬜️ No whiteboard interview</div>
+                                <div class="benefit-item" data-benefit="no_monitoring">👀 No monitoring system</div>
+                                <div class="benefit-item" data-benefit="no_politics">🚫 No politics at work</div>
+                                <div class="benefit-item" data-benefit="hire_old">🎅 We hire old (and young)</div>
+                            </div>
+                        </div>
+
+                        <!-- How to apply -->
+                        <div>
+                            <span class="head">How to apply?</span>
+                            <div class="editor-container">
+                                <div class="toolbar">
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn btn-undo" title="Undo">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+                                        </button>
+                                        <button class="tb-btn btn-redo" title="Redo">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg>
+                                        </button>
+                                    </div>
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn btn-strong"><strong>B</strong></button>
+                                        <button class="tb-btn btn-italic"><em style="font-family:Georgia,serif;">I</em></button>
+                                    </div>
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn tb-btn--text">H1</button>
+                                        <button class="tb-btn tb-btn--text">H2</button>
+                                    </div>
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#555"><circle cx="4" cy="6" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="4" cy="18" r="1.5"/><rect x="8" y="5" width="13" height="2" rx="1"/><rect x="8" y="11" width="13" height="2" rx="1"/><rect x="8" y="17" width="13" height="2" rx="1"/></svg>
+                                        </button>
+                                        <button class="tb-btn">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><line x1="10" y1="6" x2="21" y2="6"/><line x1="10" y1="12" x2="21" y2="12"/><line x1="10" y1="18" x2="21" y2="18"/><text x="3" y="7" font-size="5" fill="#555" stroke="none">1</text><text x="3" y="13" font-size="5" fill="#555" stroke="none">2</text><text x="3" y="19" font-size="5" fill="#555" stroke="none">3</text></svg>
+                                        </button>
+                                    </div>
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn btn-align-left">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="9" y1="12" x2="21" y2="12"/><line x1="9" y1="18" x2="21" y2="18"/><polyline points="7,9 3,12 7,15"/></svg>
+                                        </button>
+                                        <button class="tb-btn">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="9" y1="12" x2="21" y2="12"/><line x1="9" y1="18" x2="21" y2="18"/><polyline points="3,9 7,12 3,15"/></svg>
+                                        </button>
+                                    </div>
+                                    <div class="toolbar-group">
+                                        <button class="tb-btn">
+                                            <svg width="20" height="18" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="editor-body" contenteditable="true"></div>
+                            </div>
+                        </div>
+
+                        <!-- Apply url -->
+                        <div>
+                            <span class="head">Apply URL*</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position" placeholder="https://">
+                            <span class="info">Apply URLs with a form an applicant can fill out generally receive a lot more applicants than having people apply by email(below).
+                                A good platform to have applicants apply on is <b><u>Lever</u></b>(not affilated).
+                            </span>
+                        </div>
+
+                        <!-- Apply email -->
+                        <div>
+                            <span class="head">Apply email address*</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position" placeholder="Apply email address">
+                            <span class="info">This email is public(!), the [ Apply ] button links to it if you do not specify an Apply URL above. We recommend using an Apply URL,
+                                instead of an Apply Email Address, because you might get a lit of spam/automated applicants by email.
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <!-- Company section -->
+                    <div class="group">
+                        <div class="group-heading">Company</div>
+
+                        <div>
+                            <span class="head">Company Twitter</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position" placeholder="username">
+                            <span class="info">Twitter username </span>
+                        </div>
+
+                        <div>
+                            <span class="head">Company Email* (Stays Private, for Invoice + Edit Link)</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position">
+                            <span class="info">Make sure this email is accessible by you! We use this to send the invoice and edit link. We can not and do not manually
+                            resend it! If you use your company domain (same as company name), we will show a [ Verified ] tag on your job post.></span>
+                        </div>
+
+                        <div>
+                            <span class="head">Invoice Email (Stays Private)</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position">
+                            <span class="info">We send a copy of the invoice and edit link to here too. You can write your finance department or accountant expenses email here so
+                                they get a copy of the invoice for your bookkeeping.
+                            </span>
+                        </div>
+
+                        <div>
+                            <span class="head">Invoice Address*</span>
+                            <textarea name="company_address" class="textarea_company_address" placeholder="e.g. your company's full name and invoice address, including building, street, city and country; also things like your VAT number, this is shown on the invoice."></textarea>
+                            <span class="info">Specific your company address here and we'll put it on your invoice for your bookkeeping. Be sure to
+                                [ Save changes ] in bottom right after editing your invoice address. Then it'll be instantly updated on the invoice.
+                            </span>
+                        </div>
+
+                        <div>
+                            <span class="head">Invoice notes / Po number</span>
+                            <input type="text" name="position" maxlength="60" data-required="required" data-name="a job position" placeholder="e.g. PO number 1234">
+                            <span class="info">Not required. Add notes here that you'd like to see on the invoice/receipt such as a pUrchase Order number or any other internal notes you need for reference. You can add or edit this later.</span>
+                        </div>
+
+                        <div class="pay-later">
+                            <span class="head">Pay Later</span>
+                            <input type="checkbox" class="design-check" id="design-check">
+                            <span class="span_pay_later">I'd like to pay later</span>
+                            <span class="info">Need to get approval for this payment? Or send the invoice to your finance department first?
+                                No problem, we'll save your job post and send you (and your finance department below) a payment link. Once it's paid we immedieately publish it! </span>
+                        </div>
+                    </div>
+
+                    <!-- Feedback about remoteok_v1 -->
+                    <div class="group">
+                        <div class="group-heading">Feedback about remote ok</div>
+
+                        <div>
+                            <span class="head">Feedback Box</span>
+                            <textarea name="company_address" class="textarea_company_address"></textarea>
+                            <span class="info">This isn't part of the job post. If you have any feature requests or general feedback about posting a job Remote OK, leave it here. Please be radically honest, I'm always improving the site and act on your feedback fast. It's most important that you're happy with the site and I want you to keep coming back to post here!
+                                This feedback box gets sent straight to my phone wherever I am. -Pieter Levels, Solofounder of Remote OK</span>
+                        </div>
+                    </div>
+
+                    <!-- Preview -->
+                    <div class="group">
+                        <div class="group-heading">Preview</div>
+
+                        <div class="preview-intro">
+                            <p class="preview-intro-title">Here's a preview of how your job post will look like</p>
+                            <p class="preview-intro-sub">Don't worry if it's not perfect the first time: your job is fully editable for free after posting it!</p>
+                        </div>
+
+                        <div class="preview-card">
+
+                            <!-- Yellow header -->
+                            <div class="preview-header">
+                                <div class="preview-logo">
+                                    <span class="preview-logo-text">r|OK</span>
+                                </div>
+                                <div class="preview-company">
+                                    <span class="preview-company-name">Company</span>
+                                    <span class="preview-position">Position</span>
+                                    <div class="preview-salary-bars">
+                                        <span class="preview-bar"></span>
+                                        <span class="preview-bar"></span>
+                                        <span class="preview-bar"></span>
+                                    </div>
+                                </div>
+                                <div class="preview-tags">
+                                    <span class="preview-tag">tag</span>
+                                    <span class="preview-tag">tag</span>
+                                    <span class="preview-tag">tag</span>
+                                </div>
+                                <button class="preview-apply-btn">Apply</button>
+                            </div>
+
+                            <!-- Job box -->
+                            <div class="preview-body">
+                                <div class="preview-watermark">PREVIEW</div>
+                                <p class="preview-hiring">Company is hiring a</p>
+                                <h2 class="preview-job-title">Remote Position</h2>
+                                <p class="preview-desc">The description of the job position will appear here. Write this in the "Job Description" box above.</p>
+
+                                <!-- How to apply box -->
+                                <div class="preview-apply-box">
+                                    <h3 class="preview-apply-title">How do you apply?</h3>
+                                    <p class="preview-apply-desc">Here the instructions go on how to apply for this job. Write them in the "How to Apply?" box.</p>
+                                    <button class="preview-apply-job-btn">Apply for this job</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- From our partners -->
+                    <div class="group">
+                        <div class="group-heading">From Our Parrners (Opens in New Window)</div>
+                        <div class="lh-job-ad">
+                            <img src="../images/ad1.png" alt="ad-logo" class="lh-job-logo">
+                            <div class="lh-ad-info">
+                                <span class="lh-ad-title">Nomad Insurance by SafetyWing</span>
+                                <span class="lh-ad-description">Global health coverage for remote workers and nomads</span>
+                            </div>
+                            <a href="#" class="lh-btn lh-signup-btn">Sign up</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right sidebar -->
+                <div class="right">
+
+                    <!-- Big companies -->
+                    <div class="sidebar-company">
+                        <p class="sidebar-company-text">
+                            Remote OK is <a href="#" class="sb-link">the most popular remote jobs board in the world</a> trusted by millions of remote workers and leading remote companies like
+                        </p>
+                        <div class="sb-logos">
+                            <img src="../images/post-job/aws.png" alt="AWS" class="sb-logo-img">
+                            <img src="../images/post-job/espn.svg" alt="ESPN" class="sb-logo-img">
+                            <img src="../images/post-job/ibm.png" alt="IBM" class="sb-logo-img">
+                            <img src="../images/post-job/microsoft.png" alt="Microsoft" class="sb-logo-img">
+                            <img src="../images/post-job/scale-ai.png" alt="Scale AI" class="sb-logo-img">
+                            <img src="../images/post-job/ycombinator.png" alt="Y Combinator" class="sb-logo-img">
+                            <img src="../images/post-job/github.png" alt="GitHub" class="sb-logo-img">
+                            <img src="../images/post-job/posthog.png" alt="PostHog" class="sb-logo-img">
+                            <img src="../images/post-job/mozilla.png" alt="Mozilla" class="sb-logo-img">
+                            <img src="../images/post-job/stripe.png" alt="Stripe" class="sb-logo-img">
+                            <img src="../images/post-job/cloudflare.png" alt="Cloudflare" class="sb-logo-img">
+                            <img src="../images/post-job/shopify.png" alt="Shopify" class="sb-logo-img">
+                            <img src="../images/post-job/godaddy.png" alt="GoDaddy" class="sb-logo-img">
+                            <img src="../images/post-job/easyjet.png" alt="easyJet" class="sb-logo-img">
+                            <img src="../images/post-job/indeed.png" alt="Indeed" class="sb-logo-img">
+                        </div>
+                        <a href="#" class="sb-show-more">SHOW MORE</a>
+                    </div>
+
+                    <!-- Starting from -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Starting from</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon">💳</span>
+                            <strong>$299</strong>
+                        </div>
+                        <span class="sb-stat-label">for 30 days</span>
+                    </div>
+
+                    <!-- Reach -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Reach</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon">🚀</span>
+                            <strong>2,800,000+</strong>
+                        </div>
+                        <span class="sb-stat-label">remote workers/mo</span>
+                    </div>
+
+                    <!-- Distributed -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Distributed</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon"><img src="../images/google.svg" alt="googleicon"></span>
+                            <strong>Google for Jobs</strong>
+                        </div>
+                        <span class="sb-stat-label">recruitment network</span>
+                    </div>
+
+                    <!-- Rated -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Rated</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon">⭐️⭐️⭐️⭐️⭐️</span>
+                        </div>
+                        <span class="sb-stat-label">Customer rating <b>9.0 | 60,259</b> reviews</span>
+                    </div>
+
+                    <!-- Emailed to -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Emailed to</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon"><img src="../images/post-job/mail.gif" alt="mail"></span>
+                            <strong>2,320.260</strong>
+                        </div>
+                        <span class="sb-stat-label">remote ob seekers</span>
+                    </div>
+
+                    <!-- Crossposted to -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Crossposted to</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon">✨</span>
+                            <strong>240 job boards</strong>
+                        </div>
+                        <span class="sb-stat-label">that currently use <a href="#">our API</a></span>
+                    </div>
+
+                    <!-- Guaranteed -->
+                    <div class="sb-stat">
+                        <span class="sb-stat-label">Guaranteed</span>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon">🎡</span>
+                            <strong>200+ [Apply] clicks</strong>
+                        </div>
+                        <span class="sb-stat-label">or we auto bump it for free</span>
+                    </div>
+
+                    <!-- Paywith -->
+                    <div class="sidebar-company">
+                        <div class="sb-stat-label">Guaranteed</div>
+                        <div class="sb-stat-value">
+                            <span class="sb-stat-icon"><img src="../images/post-job/payment.png" class="payment-cards" alt=""></span>
+                        </div>
+                        <span class="sb-stat-label">🔒 Secure payment with stripe</span>
+                    </div>
+
+                    <!-- Workers with cmt -->
+                    <div class="sb-worker">
+                        <img src="../images/post-job/edwin.png" alt="Edwin" class="sb-avatar">
+                        <p class="sb-quote">"<mark>The respone has been amazing! A lotttt of applicants.</mark>Thank you, and everything Remote OK did, to hlep with this!"</p>
+                        <p class="sb-underline">- <a href="#" class="sb-name">Edwin</a>, DevRel at <a href="#" class="sb-name">OpenAI</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/sara.png" alt="Sara" class="sb-avatar">
+                        <p class="sb-quote">"Remote OK has been <mark>an essential platform</mark> for attracting great talent to our remote-first company"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Sara</a>, Recruitment at <a href="#" class="sb-name">Komoot</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/andy.png" alt="Andy" class="sb-avatar">
+                        <p class="sb-quote">"I want to say that having <mark>1,500 applicants to sort through is a good problem to have</mark> and thanks to y'all for making that happen"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Andy</a>, CEO at <a href="#" class="sb-name">Tettra</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/tris.png" alt="Tris" class="sb-avatar">
+                        <p class="sb-quote">"FYI - <mark>We are loving the performance of the job ads</mark>, we have had so many great applicants. Thank you for your great work on building this job board :)"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Tris</a>, Global Sourcing Lead at <a href="#" class="sb-name">Aula Education</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/zsolt.png" alt="Zsolt" class="sb-avatar">
+                        <p class="sb-quote">"I love the site, <mark>I tried so many different job sites and Remote OK is by far the best to deliver</mark>"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Zsolt</a>, Founder &amp; CEO at <a href="#" class="sb-name">PingPong</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/baptiste.png" alt="Baptiste" class="sb-avatar">
+                        <p class="sb-quote">"We super like Remote OK. <mark>We had around 100 applicants</mark> for our previous job post, so we are doing a new one :)"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Baptiste</a>, Founder &amp; CEO at <a href="#" class="sb-name">Crisp Chat</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/ken.png" alt="Ken" class="sb-avatar">
+                        <p class="sb-quote">"Awesome, you rock! <mark>Your customer support is a perfect example of why I stick with your site</mark> as our "go-to" job board..."</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Ken</a>, CEO at <a href="#" class="sb-name">Savvy</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/peter.png" alt="Peter" class="sb-avatar">
+                        <p class="sb-quote">"Hey Pieter, just a quick shout out... people coming from Remote OK are <mark>much much much more valid and higher quality</mark> compared to people coming from LinkedIn, Angel, VirtualVocations, Remotive, or Indeed, as we posted our jobs there too. So big fan of Remote OK, the last job was only posted there. Thanks for the good stuff!"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Peter</a>, COO at <a href="#" class="sb-name">KISSPatent</a></p>
+                    </div>
+
+                    <div class="sb-worker">
+                        <img src="../images/post-job/alex.png" alt="Alex" class="sb-avatar">
+                        <p class="sb-quote">"Thank you for the collaboration, it was a pleasure working with you and with Remote OK. It was <mark>the best job board targeted at remote professionals in terms of results.</mark>"</p>
+                        <p class="sb-underline">— <a href="#" class="sb-name">Alex</a>, Global Sourcing Strategist at <a href="#" class="sb-name">Crossover</a></p>
+                    </div>
+
+                    <!-- Pieter Letter -->
+                    <div class="sb-worker">
+                        <img src="../images/post-job/pieter.png" alt="Pieter" class="sb-avatar">
+                            <div class="sb-letter">
+                                <p>👋 Hi! I'm the maker of Remote OK and other sites related to remote work such as Nomads.com. Remote OK isn't a big team, it's actually just a one-man operation which is me on a laptop somewhere in the world. I built Remote OK to help 🚀 accelerate the revolution that is remote work (and pay my rent and coffee). My site has now become the <a href="#" class="sb-link">#1 remote job platform</a> in the world!</p>
+                                <p>Remote work gives people more flexibility in their daily lives, and lets employers hire the 👩‍💼 best talent regardless of where they are located in the 🌍 world. That's the most significant change to work since the industrial revolution, and that's why I make this site.</p>
+                                <p>Need help posting your job? Here's <a href="#" class="sb-link">my X</a>. Tweet to me and I'll help you personally and can also help you if you'd like to buy multiple <a href="#" class="sb-link">job posts packages</a> or <a href="#" class="sb-link">get a discount</a>.</p>
+                                <p>Go remote!</p>
+                                <p>— <a href="#" class="sb-name">Pieter Levels</a>, Solofounder of <strong>Remote OK</strong></p>
+                            </div>
+                        </div>
+                     </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="sticky-footer">
+                    <div class="wrapper-left">
+                        <div class="group">
+                            <div class="sticky-logo">
+                                <img src="../images/remoteok.gif" alt="logo" class="lh-job-logo">
+                            </div>
+                            <div class="preview-td-company">
+                                <h3 class="sticky-company-name">Company</h3>
+                                <h2 class="sticky-position">Position</h2>
+                            </div>
+                            <div class="preview-td-apply">
+                                <button class="sticky-apply-btn">Apply</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper-right">
+                        <div class="action-post">
+                            Post a job - $<span class="price"><s>545</s> $491</span>
+                        </div>
+                    </div>
+                </div>
+
+            <script src="../js/post_job.js"></script>
+        </body>
+    </html>
