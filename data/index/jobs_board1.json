@@ -1,0 +1,160 @@
+[
+    {
+        "type": "ad",
+        "logo": "images/ad1.png",
+        "title": "Nomad Insurance by SafetyWing",
+        "description": "Global health coverage for remote workers and nomads",
+        "btnLabel": "Sign up today",
+        "href": "#",
+        "adClass": "lh-nomad"
+    },
+    {
+        "type": "featured",
+        "logo": "images/company2.png",
+        "title": "Junior Crypto Analyst & Trader",
+        "company": "ELEMENTAL TERRA",
+        "isNew": true,
+        "verified": true,
+        "tags": ["🌍 Worldwide", "💰 $50k - $70k", "⏰ Part time"],
+        "categories": ["Other", "Crypto", "Finance"],
+        "time": "28d",
+        "website": "elementalterra.io",
+        "applyUrl": "https://tally.so/r/ODAKrA",
+        "detail": {
+            "hiring": "ELEMENTAL TERRA is hiring a",
+            "role": "Remote Junior Crypto Analyst & Trader",
+            "intro": "We are building the future of decentralized finance. As a Junior Crypto Analyst & Trader, you'll join our distributed team to research, analyze, and trade digital assets across multiple blockchain ecosystems.",
+            "workOn": [
+                "Monitor and analyze cryptocurrency markets in real time across spot and derivatives",
+                "Execute trades following team strategy with precision and speed",
+                "Prepare daily and weekly market analysis reports for the team",
+                "Research emerging DeFi projects, protocols, and on-chain data",
+                "Build and maintain dashboards to track portfolio performance",
+                "Collaborate with senior traders to refine and optimize strategies"
+            ],
+            "whoYouAre": [
+                "You have a strong understanding of crypto markets and blockchain fundamentals",
+                "You're comfortable working in a fast-paced, fully remote async environment",
+                "You use data to make decisions — not gut feelings",
+                "You don't need to be managed. You see what needs to happen and you make it happen",
+                "Familiarity with Python or data tools is a plus"
+            ],
+            "whyWant": [
+                "You'll have real ownership over research and trade execution",
+                "Work with a small team shipping fast in a high-signal environment",
+                "Profit sharing tied directly to team performance",
+                "Fully remote, async-friendly, worldwide"
+            ],
+            "whyNot": [
+                "Markets don't sleep — this role requires attention during volatile periods",
+                "We move fast. If you want slow and steady, this isn't it",
+                "You'll context-switch often between analysis, reporting, and execution"
+            ],
+            "salary": "💰 $50,000 — $70,000/year",
+            "benefits": [
+                "🌎 Worldwide remote",
+                "⏰ Flexible, async work environment",
+                "💰 Profit sharing",
+                "📚 Learning & research budget"
+            ]
+        }
+    },
+    {
+        "type": "job",
+        "logo": "images/company3.png",
+        "title": "Engineering Manager",
+        "company": "EnergyHub",
+        "isNew": true,
+        "location": "🌍 Probably worldwide",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Manager", "System", "Technical"],
+        "time": "2h",
+        "paperclip": true,
+        "featured": true,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company4.png",
+        "title": "Senior Human Resources Manager",
+        "company": "Flatiron Energy",
+        "isNew": true,
+        "location": "🌍 Boulder/Denver, New York City",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Manager", "HR", "Training"],
+        "time": "2h",
+        "paperclip": true,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company5.png",
+        "title": "VP Data and Analytics",
+        "company": "Cobalt Service Partners",
+        "isNew": false,
+        "location": "🌍 Probably worldwide",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Manager", "HR", "Training"],
+        "time": "3h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company6.png",
+        "title": "Relationship Manager Northeast",
+        "company": "Palmetto Clean Technology",
+        "isNew": false,
+        "location": "🌍 Northeast, United States",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Manager", "Financial", "HR"],
+        "time": "3h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company7.png",
+        "title": "Software Engineer",
+        "company": "Pomelo Care",
+        "isNew": true,
+        "location": "🌍 Boulder/Denver, New York City",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Software", "React"],
+        "time": "3h",
+        "paperclip": false,
+        "featured": true,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company8.png",
+        "title": "Senior Cloud Engineer",
+        "company": "Kunai",
+        "isNew": false,
+        "location": "🇺🇸 United States",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Full-Stack", "DevOps", "Financial"],
+        "time": "3h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "type": "job",
+        "logo": "images/company9.png",
+        "title": "Loan Officer",
+        "company": "Figure",
+        "isNew": false,
+        "location": "🇺🇸 United States",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Support", "Financial", "Finance"],
+        "time": "3h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    }
+]

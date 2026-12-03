@@ -1,0 +1,80 @@
+[
+    {
+        "logo": "images/company3.png",
+        "title": "Product Designer",
+        "company": "EnergyHub",
+        "isNew": true,
+        "location": "🌍 Worldwide",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Design", "UI/UX", "Product"],
+        "time": "4h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-btn-blue lh-job-apply"
+    },
+    {
+        "logo": "images/company5.png",
+        "title": "Backend Engineer",
+        "company": "Cobalt Service Partners",
+        "isNew": false,
+        "location": "🇪🇺 Europe",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Engineer", "Python", "Cloud"],
+        "time": "5h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "logo": "images/company6.png",
+        "title": "DevOps Engineer",
+        "company": "Palmetto Clean Technology",
+        "isNew": true,
+        "location": "🇺🇸 United States",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["DevOps", "AWS", "Technical"],
+        "time": "6h",
+        "paperclip": false,
+        "featured": true,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "logo": "images/company7.png",
+        "title": "Growth Marketing Manager",
+        "company": "Pomelo Care",
+        "isNew": false,
+        "location": "🌍 Probably worldwide",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Marketing", "Growth", "Manager"],
+        "time": "7h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-btn-blue lh-job-apply"
+    },
+    {
+        "logo": "images/company8.png",
+        "title": "Data Scientist",
+        "company": "Kunai",
+        "isNew": true,
+        "location": "⛩ Asia",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Data", "Python", "Finance"],
+        "time": "8h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    },
+    {
+        "logo": "images/company9.png",
+        "title": "Customer Success Manager",
+        "company": "Figure",
+        "isNew": false,
+        "location": "🇬🇧 United Kingdom",
+        "salary": "🔥 Upgrade to Premium to see...",
+        "categories": ["Support", "Sales", "Manager"],
+        "time": "9h",
+        "paperclip": false,
+        "featured": false,
+        "btnClass": "lh-job-apply"
+    }
+]

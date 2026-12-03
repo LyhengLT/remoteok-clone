@@ -28,19 +28,19 @@ const jobsBoard2Container = document.querySelector("#jobs-board2");
 const subscribeContainer = document.querySelector("#subscribe");
 
 Promise.all([
-    fetch("../../data/index/header_btns.json").then(r => r.json()),
-    fetch("../../data/index/announcement.json").then(r => r.json()),
-    fetch("../../data/index/logo_dropdown.json").then(r => r.json()),
-    fetch("../../data/index/search_options.json").then(r => r.json()),
-    fetch("../../data/index/location_options.json").then(r => r.json()),
-    fetch("../../data/index/salary.json").then(r => r.json()),
-    fetch("../../data/index/benefits_options.json").then(r => r.json()),
-    fetch("../../data/index/sort_by.json").then(r => r.json()),
-    fetch("../../data/index/filter_tags.json").then(r => r.json()),
-    fetch("../../data/index/jobs_board1.json").then(r => r.json()),
-    fetch("../../data/index/premium.json").then(r => r.json()),
-    fetch("../../data/index/jobs_board2.json").then(r => r.json()),
-    fetch("../../data/index/subscribe.json").then(r => r.json())
+    fetch("data/index/header_btns.json").then(r => r.json()),
+    fetch("data/index/announcement.json").then(r => r.json()),
+    fetch("data/index/logo_dropdown.json").then(r => r.json()),
+    fetch("data/index/search_options.json").then(r => r.json()),
+    fetch("data/index/location_options.json").then(r => r.json()),
+    fetch("data/index/salary.json").then(r => r.json()),
+    fetch("data/index/benefits_options.json").then(r => r.json()),
+    fetch("data/index/sort_by.json").then(r => r.json()),
+    fetch("data/index/filter_tags.json").then(r => r.json()),
+    fetch("data/index/jobs_board1.json").then(r => r.json()),
+    fetch("data/index/premium.json").then(r => r.json()),
+    fetch("data/index/jobs_board2.json").then(r => r.json()),
+    fetch("data/index/subscribe.json").then(r => r.json())
 ]).then(([
     headerData, 
     announcementData, 

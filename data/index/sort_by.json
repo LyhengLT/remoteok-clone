@@ -1,0 +1,9 @@
+[
+    { "value": "default", "label": "🦴 Sort by", "selected": true },
+    { "value": "date",    "label": "🆕 Latest jobs" },
+    { "value": "salary",  "label": "💵 Highest paid" },
+    { "value": "views",   "label": "👀 Most viewed" },
+    { "value": "applied", "label": "✅ Most applied" },
+    { "value": "hot",     "label": "🔥 Hottest" },
+    { "value": "benefits","label": "🎪 Most benefits" }
+]

@@ -1,0 +1,7 @@
+{
+    "text": "👉 Hiring remotely? Reach <u>2,500,000+ remote workers</u> 🏆 #1 Remote Job Platform",
+    "buttons": [
+        { "label": "Post a remote Job →", "href": "/post-job", "class": "lh-btn lh-btn-blue" },
+        { "label": "Hide this", "id": "hide", "class": "lh-btn lh-btn-outline" }
+    ]
+}

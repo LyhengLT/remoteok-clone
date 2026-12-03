@@ -1,0 +1,76 @@
+{
+    "top": [
+        { "label": "👩‍💻 Join Remote OK", "href": "/" },
+        { "label": "👋 Log in", "href": "/login" }
+    ],
+    "sections": [
+        {
+            "title": "GENERAL",
+            "links": [
+                { "label": "🌐 Frontpage", "href": "/" },
+                { "label": "🏝 Remote jobs", "href": "/" },
+                { "label": "🌗 Dark mode", "href": "#" },
+                { "label": "👩‍💻 Hire remote workers", "href": "#" },
+                { "label": "🚨 Post a job", "href": "/post-job" },
+                { "label": "⭐️ Go premium", "href": "#" }
+            ]
+        },
+        {
+            "title": "TOP JOBS",
+            "links": [
+                { "label": "🦾 AI Jobs", "href": "#" },
+                { "label": "⏰ Async jobs", "href": "#" },
+                { "label": "🌎 Distributed team", "href": "#" },
+                { "label": "🎧 Support jobs", "href": "#" },
+                { "label": "🤓 Engineer jobs", "href": "#" },
+                { "label": "👵 Senior jobs", "href": "#" },
+                { "label": "🤓 Software jobs", "href": "#" },
+                { "label": "🛠 Technical jobs", "href": "#" },
+                { "label": "💼 Management jobs", "href": "#" },
+                { "label": "🚀 Growth jobs", "href": "#" },
+                { "label": "🤓 Engineering jobs", "href": "#" }
+            ]
+        },
+        {
+            "title": "COMPANIES",
+            "links": [
+                { "label": "🚨 Post a remote job", "href": "/post-job" },
+                { "label": "📦 Buy a job bundle", "href": "#" },
+                { "label": "🏷 Ask for a discount", "href": "#" },
+                { "label": "💊 Health insurance for teams", "href": "#" },
+                { "label": "💊 Health insurance for nomads", "href": "#" }
+            ]
+        },
+        {
+            "title": "FEEDS",
+            "links": [
+                { "label": "🛠 Remote Jobs API", "href": "#" },
+                { "label": "🪚 RSS feed", "href": "#" },
+                { "label": "🪓 JSON feed", "href": "#" },
+                { "label": "🔶 Hacker News mode", "href": "#" },
+                { "label": "💙 Safe for work mode", "href": "#" }
+            ]
+        },
+        {
+            "title": "HELP",
+            "links": [
+                { "label": "💡 Ideas + bugs", "href": "#" },
+                { "label": "🚀 Changelog", "href": "#" },
+                { "label": "🛍️ Merch", "href": "#" },
+                { "label": "🛟 FAQ & Help", "href": "#" }
+            ]
+        },
+        {
+            "title": "OTHER PROJECTS",
+            "links": [
+                { "label": "📊 Remote work stats", "href": "#" },
+                { "label": "👷 Top remote companies", "href": "#" },
+                { "label": "💰 Highest paying remote jobs", "href": "#" },
+                { "label": "🌍 Become a digital nomad", "href": "#" },
+                { "label": "🔮 Web3 Jobs", "href": "#" },
+                { "label": "📸 Photo AI", "href": "#" },
+                { "label": "🏡 Interior AI", "href": "#" }
+            ]
+        }
+    ]
+}

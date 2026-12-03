@@ -1,0 +1,19 @@
+[
+  {
+    "label" : "Health insurance",
+    "href"  : "#",
+    "class" : "lh-btn lh-btn-health"
+  },
+
+  {
+    "label" : "Post a Job →",
+    "href"  : "/post-job",
+    "class" : "lh-btn lh-btn-blue"
+  },
+
+  {
+    "label" : "Log in",
+    "href"  : "/login",
+    "class" : "lh-btn lh-btn-black"
+  }
+]
